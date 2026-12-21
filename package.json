@@ -1,0 +1,12 @@
+{
+  "name": "counter-service",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "tsc --strict --skipLibCheck --noEmit --target es2022 --moduleResolution bundler --module esnext --jsx react-jsx app.tsx && tsx --test app.test.ts",
+    "build": "esbuild app.tsx --bundle --minify --outfile=dist/app.js && cp index.html dist/",
+    "start": "esbuild app.tsx --bundle --outfile=app.js --servedir=. --serve=127.0.0.1:8080"
+  },
+  "dependencies": {"react":"19.2.4","react-dom":"19.2.4"},
+  "devDependencies": {"@types/react":"19.2.14","@types/react-dom":"19.2.3","esbuild":"0.27.3","tsx":"4.21.0","typescript":"5.9.3"}
+}
