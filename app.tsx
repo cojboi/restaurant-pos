@@ -44,7 +44,7 @@ function App(){
     setCart(fresh());
   }
   return <>
-    <header><strong>PALM / Kitchen</strong><span>{orders.length} orders · {money(orders.reduce((s,o)=>s+o.total,0))} this session</span></header>
+    <header><strong>PALM / Kitchen</strong><span>{orders.length} {orders.length===1?'order':'orders'} · {money(orders.reduce((s,o)=>s+o.total,0))} this session</span></header>
     <main><section><h1>Counter service</h1><div className="menu">{menu.map((m,i)=>
       <article key={m.name}><small>{stock[i]-cart[i]} available</small>
       <h3>{m.name}</h3><p>{money(m.price)}</p>
