@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palm Kitchen | Counter service</title>
+<style>
+*{box-sizing:border-box}body{width:min(1100px,94%);margin:auto;color:#283c32;background:#faf6ed;font:16px/1.5 system-ui}
+header,.qty,p{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:22px 0}strong{color:#9c3919;letter-spacing:.07em}
+h1{font:clamp(36px,5vw,62px) Georgia;margin:12px 0 22px}
+main,.menu{display:grid;gap:16px;grid-template-columns:2fr 1fr;align-items:start}
+.menu{grid-template-columns:repeat(auto-fit,minmax(min(195px,100%),1fr))}
+article,aside{background:white;border:1px solid #e5ddca;border-radius:18px;padding:20px}
+aside{background:#173e34;color:white}
+button{border:none;padding:12px 15px;color:#183528;background:#fbd494;font:bold 15px system-ui;cursor:pointer;border-radius:10px}
+button:disabled{opacity:.48;cursor:default}button+button{margin:8px 0}
+h3{margin:8px 0}small,footer{font-size:14px}
+#receipt{border-top:1px dashed #c1d8bd;margin-top:20px;padding-top:15px}
+@media(max-width:760px){main{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}article{padding:10px}.qty{gap:3px}}
+@media print{header,section,footer,aside>:not(#receipt),button{display:none}main{display:block}aside{background:white;color:black}}
+</style><div id="root"></div><script src="app.js" defer></script></html>
